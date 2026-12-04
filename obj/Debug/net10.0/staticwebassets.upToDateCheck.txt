@@ -1,0 +1,4 @@
+wwwroot\css\site.css
+wwwroot\js\site.js
+C:\Users\User\Downloads\AD02-Mantenimiento_listo\AD02-Mantenimiento\MantenimientoAutomotriz\wwwroot\css\site.css
+C:\Users\User\Downloads\AD02-Mantenimiento_listo\AD02-Mantenimiento\MantenimientoAutomotriz\wwwroot\js\site.js

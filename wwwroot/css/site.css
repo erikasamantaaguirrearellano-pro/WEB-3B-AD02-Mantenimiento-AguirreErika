@@ -1,0 +1,316 @@
+/* =========================================================
+   Taller Automotriz - Paleta café y blanco
+   ========================================================= */
+:root {
+    --cafe-oscuro: #4b3621;
+    --cafe: #6f4e37;
+    --cafe-medio: #8b6b4a;
+    --cafe-claro: #c8ad8d;
+    --crema: #f5efe6;
+    --blanco: #ffffff;
+}
+
+html, body {
+    height: 100%;
+}
+
+body {
+    display: flex;
+    flex-direction: column;
+    background-color: var(--crema);
+    color: var(--cafe-oscuro);
+    font-family: "Segoe UI", system-ui, -apple-system, Roboto, Arial, sans-serif;
+}
+
+main {
+    flex: 1 0 auto;
+}
+
+/* Contenido centrado con ancho máximo */
+.contenedor-centrado {
+    max-width: 1140px;
+    margin-left: auto;
+    margin-right: auto;
+}
+
+/* ---------- Barra de navegación ---------- */
+.barra-cafe {
+    background-color: var(--cafe-oscuro);
+    box-shadow: 0 2px 6px rgba(0, 0, 0, .15);
+}
+
+.barra-cafe .nav-link {
+    color: var(--crema) !important;
+    border-radius: .4rem;
+    padding-left: .8rem !important;
+    padding-right: .8rem !important;
+}
+
+.barra-cafe .nav-link:hover,
+.barra-cafe .nav-link:focus {
+    background-color: var(--cafe);
+}
+
+/* ---------- Tarjetas ---------- */
+.tarjeta {
+    background-color: var(--blanco);
+    border-radius: 1rem;
+    border-top: 6px solid var(--cafe);
+    box-shadow: 0 6px 18px rgba(75, 54, 33, .12);
+    padding: 2rem;
+}
+
+.tarjeta-formulario {
+    max-width: 820px;
+    margin: 0 auto;
+}
+
+.titulo {
+    font-size: 1.75rem;
+    font-weight: 700;
+    color: var(--cafe-oscuro);
+}
+
+.icono-grande {
+    font-size: 3rem;
+    color: var(--cafe);
+    display: block;
+    margin: .75rem auto 0;
+    line-height: 1;
+}
+
+.obligatorio {
+    color: #b02a37;
+}
+
+/* ---------- Tarjetas de resumen (inicio) ---------- */
+.resumen {
+    background-color: var(--crema);
+    border: 1px solid var(--cafe-claro);
+    border-radius: .8rem;
+    padding: 1rem .5rem;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+.resumen-numero {
+    font-size: 2rem;
+    font-weight: 700;
+    color: var(--cafe);
+    line-height: 1.1;
+}
+
+.resumen-texto {
+    font-size: .9rem;
+    color: var(--cafe-medio);
+}
+
+/* ---------- Botones ---------- */
+.btn-cafe {
+    background-color: var(--cafe);
+    border-color: var(--cafe);
+    color: var(--blanco);
+}
+
+.btn-cafe:hover,
+.btn-cafe:focus {
+    background-color: var(--cafe-oscuro);
+    border-color: var(--cafe-oscuro);
+    color: var(--blanco);
+}
+
+.btn-outline-cafe {
+    background-color: var(--blanco);
+    border-color: var(--cafe);
+    color: var(--cafe);
+}
+
+.btn-outline-cafe:hover,
+.btn-outline-cafe:focus,
+.btn-outline-cafe.show {
+    background-color: var(--cafe);
+    border-color: var(--cafe);
+    color: var(--blanco);
+}
+
+.btn-eliminar {
+    background-color: #a63d2f;
+    border-color: #a63d2f;
+    color: var(--blanco);
+}
+
+.btn-eliminar:hover,
+.btn-eliminar:focus {
+    background-color: #7f2c21;
+    border-color: #7f2c21;
+    color: var(--blanco);
+}
+
+/* ---------- Formularios ---------- */
+.form-label {
+    font-weight: 600;
+    color: var(--cafe-oscuro);
+}
+
+.form-control:focus,
+.form-select:focus,
+.form-check-input:focus {
+    border-color: var(--cafe-medio);
+    box-shadow: 0 0 0 .2rem rgba(111, 78, 55, .25);
+}
+
+.form-check-input:checked {
+    background-color: var(--cafe);
+    border-color: var(--cafe);
+}
+
+.grupo-estados {
+    background-color: var(--crema);
+    border: 1px solid var(--cafe-claro);
+    border-radius: .5rem;
+    padding: .6rem 1rem;
+}
+
+/* Campos con error de validación del servidor */
+.input-validation-error {
+    border-color: #dc3545 !important;
+}
+
+/* Oculta el resumen de validación cuando no hay errores */
+.validation-summary-valid {
+    display: none;
+}
+
+.validation-summary-errors ul {
+    margin-bottom: 0;
+}
+
+.buscador {
+    max-width: 380px;
+}
+
+.input-group-text {
+    background-color: var(--crema);
+    color: var(--cafe);
+    border-color: var(--cafe-claro);
+}
+
+/* ---------- Tabla ---------- */
+.tabla-cafe thead th {
+    background-color: var(--cafe);
+    color: var(--blanco);
+    font-weight: 600;
+    border-bottom: none;
+    white-space: nowrap;
+}
+
+.tabla-cafe thead th:first-child {
+    border-top-left-radius: .5rem;
+}
+
+.tabla-cafe thead th:last-child {
+    border-top-right-radius: .5rem;
+}
+
+.tabla-cafe tbody tr:nth-child(even) td {
+    background-color: #faf6f0;
+}
+
+.tabla-cafe tbody tr:hover td {
+    background-color: #efe5d8;
+}
+
+.celda-observaciones {
+    max-width: 220px;
+    white-space: nowrap;
+    overflow: hidden;
+    text-overflow: ellipsis;
+}
+
+/* ---------- Etiquetas de estado ---------- */
+.etiqueta-estado {
+    display: inline-block;
+    padding: .25rem .6rem;
+    border-radius: 1rem;
+    font-size: .8rem;
+    font-weight: 600;
+    white-space: nowrap;
+}
+
+.estado-pendiente {
+    background-color: #f3e3c3;
+    color: #7a5a1e;
+}
+
+.estado-proceso {
+    background-color: #e2d3c1;
+    color: var(--cafe-oscuro);
+}
+
+.estado-completado {
+    background-color: #d8ead3;
+    color: #2f5a27;
+}
+
+.estado-cancelado {
+    background-color: #f1d6d2;
+    color: #8a2f24;
+}
+
+.dropdown-item.active,
+.dropdown-item:active {
+    background-color: var(--cafe);
+    color: var(--blanco);
+}
+
+/* ---------- Modal ---------- */
+.encabezado-modal {
+    background-color: var(--cafe-oscuro);
+    color: var(--blanco);
+}
+
+/* ---------- Pie de página ---------- */
+.pie {
+    flex-shrink: 0;
+    background-color: var(--cafe-oscuro);
+    color: var(--crema);
+    font-size: .85rem;
+}
+
+/* ---------- Iconos centrados ---------- */
+/* Centra verticalmente los iconos con el texto y los baja un poco */
+.bi::before {
+    vertical-align: middle;
+    position: relative;
+    top: 1px;
+}
+
+/* Botones con icono: contenido centrado horizontal y verticalmente */
+.btn {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.navbar-brand,
+.etiqueta-estado {
+    display: inline-flex;
+    align-items: center;
+}
+
+.nav-link,
+.dropdown-item {
+    display: flex;
+    align-items: center;
+}
+
+.alert .bi {
+    align-self: center;
+}
+
+@media (max-width: 576px) {
+    .tarjeta {
+        padding: 1.25rem;
+    }
+}

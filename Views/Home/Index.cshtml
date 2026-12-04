@@ -1,0 +1,57 @@
+@model InicioViewModel
+@{
+    ViewData["Title"] = "Inicio";
+}
+
+<section class="tarjeta text-center">
+    <i class="bi bi-tools icono-grande"></i>
+    <h1 class="titulo mt-2">Mantenimiento Automotriz</h1>
+    <p class="text-muted mb-4">
+        Registre, consulte, edite y elimine las solicitudes de mantenimiento de los vehículos del taller.
+    </p>
+
+    @if (Model.ErrorBaseDatos != null)
+    {
+        <div class="alert alert-danger text-start">
+            <i class="bi bi-database-x me-2"></i>@Model.ErrorBaseDatos
+        </div>
+    }
+    else
+    {
+        <div class="row g-3 mb-4">
+            <div class="col-6 col-md-3">
+                <div class="resumen">
+                    <span class="resumen-numero">@Model.Total</span>
+                    <span class="resumen-texto">Total</span>
+                </div>
+            </div>
+            <div class="col-6 col-md-3">
+                <div class="resumen">
+                    <span class="resumen-numero">@Model.Pendientes</span>
+                    <span class="resumen-texto">Pendientes</span>
+                </div>
+            </div>
+            <div class="col-6 col-md-3">
+                <div class="resumen">
+                    <span class="resumen-numero">@Model.EnProceso</span>
+                    <span class="resumen-texto">En proceso</span>
+                </div>
+            </div>
+            <div class="col-6 col-md-3">
+                <div class="resumen">
+                    <span class="resumen-numero">@Model.Completados</span>
+                    <span class="resumen-texto">Completados</span>
+                </div>
+            </div>
+        </div>
+    }
+
+    <div class="d-flex flex-wrap justify-content-center gap-2">
+        <a asp-controller="Mantenimientos" asp-action="Create" class="btn btn-cafe btn-lg">
+            <i class="bi bi-plus-circle me-1"></i> Registrar mantenimiento
+        </a>
+        <a asp-controller="Mantenimientos" asp-action="Index" class="btn btn-outline-cafe btn-lg">
+            <i class="bi bi-list-ul me-1"></i> Ver listado
+        </a>
+    </div>
+</section>

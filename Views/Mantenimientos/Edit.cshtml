@@ -1,0 +1,26 @@
+@model MantenimientoFormViewModel
+@{
+    ViewData["Title"] = "Editar mantenimiento";
+}
+
+<section class="tarjeta tarjeta-formulario">
+    <div class="text-center mb-4">
+        <i class="bi bi-pencil-square icono-grande"></i>
+        <h1 class="titulo mt-2">Editar mantenimiento</h1>
+        <p class="text-muted mb-0">Modifique los datos y guarde los cambios.</p>
+    </div>
+
+    <form asp-action="Edit" asp-route-id="@Model.Id" method="post" id="formMantenimiento">
+        <input type="hidden" asp-for="Id" />
+        <partial name="_Formulario" model="Model" />
+
+        <div class="d-flex justify-content-center gap-2 mt-4">
+            <button type="submit" class="btn btn-cafe">
+                <i class="bi bi-save me-1"></i> Guardar cambios
+            </button>
+            <a asp-controller="Home" asp-action="Index" class="btn btn-outline-cafe">
+                <i class="bi bi-arrow-left me-1"></i> Cancelar
+            </a>
+        </div>
+    </form>
+</section>
